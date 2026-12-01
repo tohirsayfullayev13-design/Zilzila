@@ -1702,7 +1702,7 @@ async function loadUz(zoom) {
 
 // ---- Real stansiyalar (WAQI / aqicn.org) va Toshkent tumanlari ----
 // Token: https://aqicn.org/data-platform/token/ (bepul). Bo'sh bo'lsa bu qism o'chiq turadi.
-const WAQI_TOKEN = '';
+const WAQI_TOKEN = '42d70c62776ae1706e5913df436dc9951a79f104';
 const TSH = 'Bektemir,41.21,69.33;Chilonzor,41.28,69.20;Yakkasaroy,41.29,69.25;Yunusobod,41.36,69.29;Mirobod,41.30,69.28;Mirzo Ulug\'bek,41.34,69.33;Olmazor,41.35,69.22;Sergeli,41.22,69.22;Shayxontohur,41.33,69.24;Uchtepa,41.29,69.16;Yashnobod,41.30,69.34;Yangihayot,41.37,69.13'.split(';').map(r => { const a = r.split(','); return {n: a[0], lat: +a[1], lon: +a[2]}; });
 const TS = {uz: {h: '📡 Real stansiyalar (WAQI)', tum: 'Toshkent tumanlari (eng yaqin stansiya)', none: 'yaqin stansiya yo\'q', cnt: 'ta stansiya', off: 'Real stansiya ma\'lumoti o\'chiq: WAQI token kerak.', fail: 'Stansiyalar yangilanmadi', t: 'vaqt', km: 'km'}, ru: {h: '📡 Реальные станции (WAQI)', tum: 'Районы Ташкента (ближайшая станция)', none: 'нет станции рядом', cnt: 'станций', off: 'Данные станций выключены: нужен токен WAQI.', fail: 'Станции не обновились', t: 'время', km: 'км'}, en: {h: '📡 Real stations (WAQI)', tum: 'Tashkent districts (nearest station)', none: 'no station nearby', cnt: 'stations', off: 'Station data is off: a WAQI token is needed.', fail: 'Stations not updated', t: 'time', km: 'km'}};
 let STD = null, stL = null, stBad = false;
