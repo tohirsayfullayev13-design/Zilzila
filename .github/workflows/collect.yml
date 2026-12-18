@@ -1,7 +1,7 @@
-name: Havo ma'lumoti yig'ish (soatlik)
+name: Havo ma'lumoti yig'ish (har 30 daqiqada)
 on:
   schedule:
-    - cron: "7 * * * *"      # har soatning 7-daqiqasi (GitHub biroz kechikishi mumkin)
+    - cron: "7,37 * * * *"   # har yarim soatda (GitHub baribir kechikishi/o'tkazib yuborishi mumkin)
   workflow_dispatch: {}
 permissions:
   contents: write
@@ -25,5 +25,4 @@ jobs:
           git config user.name "jahonnamo-bot"
           git config user.email "bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || (git commit -m "data: soatlik yig'ish" && git pull --rebase -q && git push)
-          
+          git diff --cached --quiet || (git commit -m "data: yig'ish" && git pull --rebase -q && git push)
